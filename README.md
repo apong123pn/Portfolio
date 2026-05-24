@@ -63,6 +63,6 @@ Always open to collaborations and discussions on cybersecurity. Let's make the d
 
 ---
 
-*Made with 🔥 in Dumapur, Nagaland
+*Made with 🔥 in Dimapur, Nagaland
 
 Thanks for visiting! Feel free to explore, star the repo, or reach out if you're into cybersecurity too.
